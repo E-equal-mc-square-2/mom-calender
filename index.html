@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="my">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>မြန်မာပြက္ခဒိန် | Myanmar Calendar</title>
+    <meta name="description" content="Myanmar Calendar with astrological status - ရက်ရာဇာ and ပြဿဒါး detection" />
+    <meta name="theme-color" content="#78350f" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="မြန်မာပြက္ခဒိန်" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <style>
+      @font-face {
+        font-family: 'Pyidaungsu';
+        src: url('https://cdn.jsdelivr.net/gh/nicholasturner/Pyidaungsu-Font@master/Pyidaungsu.ttf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: 'Pyidaungsu';
+        src: url('https://cdn.jsdelivr.net/gh/nicholasturner/Pyidaungsu-Font@master/Pyidaungsu-Bold.ttf') format('truetype');
+        font-weight: bold;
+        font-style: normal;
+        font-display: swap;
+      }
+      * {
+        -webkit-tap-highlight-color: transparent;
+      }
+      html, body {
+        overflow: hidden;
+        overscroll-behavior: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
